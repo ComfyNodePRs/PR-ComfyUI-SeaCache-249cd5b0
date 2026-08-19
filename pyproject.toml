@@ -6,9 +6,10 @@ requires-python = ">=3.10"
 license = "GPL-3.0-only"
 
 [project.urls]
-Repository = "https://github.com/jiwoogit/SeaCache"
+Repository = "https://github.com/chinoll/ComfyUI-SeaCache"
+SeaCacheUpstream = "https://github.com/jiwoogit/SeaCache"
 
 [tool.comfy]
-PublisherId = "local"
+PublisherId = "chinoll"
 DisplayName = "ComfyUI-SeaCache"
 Icon = ""
