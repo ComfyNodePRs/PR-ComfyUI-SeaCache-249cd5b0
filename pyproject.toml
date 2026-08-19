@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-seacache"
+version = "0.2.1"
+description = "SeaCache for native ComfyUI FLUX, HunyuanVideo, Wan2.1, and MiniMax H3 models"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+
+[project.urls]
+Repository = "https://github.com/jiwoogit/SeaCache"
+
+[tool.comfy]
+PublisherId = "local"
+DisplayName = "ComfyUI-SeaCache"
+Icon = ""
